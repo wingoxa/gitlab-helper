@@ -1,0 +1,7 @@
+gitlab_url: "https://gitlab.example.com"
+gitlab_token: "your-gitlab-token"
+
+group_whitelist:
+  - "infra"
+  - "admin-group"
+  - "mycompany/special-group"
